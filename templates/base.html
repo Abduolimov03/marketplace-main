@@ -61,7 +61,7 @@
                   <img src="{{ request.user.avatar.url }}" width="35" height="35" class=" rounded" alt="">
                 </button>
                 <ul class="dropdown-menu dropdown-menu-end dropdown-menu-lg">
-                  <li><a class="dropdown-item" href="#">Profile</a></li>
+                  <li><a class="dropdown-item" href="{% url 'profile' %}">Profile</a></li>
                   <li><a class="dropdown-item" href="{% url 'password_change' %}">Change password</a></li>
                   <li><a class="dropdown-item" href="{% url 'logout' %}">Logout</a></li>
                 </ul>
@@ -91,7 +91,7 @@
     </div>  
       
     <div class="footer m-5 mb-3 ">
-        <center class="text-muted" >Abdurasulov Codes | 2023</center>
+        <center class="text-muted" >Abduolimov Codes | 2025</center>
     </div>
     <script src="{% static 'scripts.js' %}" ></script>
     <!-- <script src="js/bootstrap.bundle.min.js"></script> -->
